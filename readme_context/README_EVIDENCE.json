@@ -1,0 +1,475 @@
+{
+  "metadata": {
+    "repository": "target",
+    "generated_at": "2026-08-31T01:25:28.653415",
+    "analyzer": "readme3",
+    "version": "2.0-evidence-first",
+    "file_count": 44
+  },
+  "policy": {
+    "purpose": "Repository evidence extraction for documentation generation.",
+    "important_rule": "Signals do not automatically represent confirmed product capabilities."
+  },
+  "files": [
+    {
+      "path": ".gitattributes",
+      "name": ".gitattributes",
+      "ext": "",
+      "language": "Other",
+      "size": 66,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "rect/rnp_generacion_industrial.json",
+      "name": "rnp_generacion_industrial.json",
+      "ext": ".json",
+      "language": "JSON",
+      "size": 8070588,
+      "text": true,
+      "important": false
+    },
+    {
+      "path": "rect/rp_destinatario.json",
+      "name": "rp_destinatario.json",
+      "ext": ".json",
+      "language": "JSON",
+      "size": 129578,
+      "text": true,
+      "important": false
+    },
+    {
+      "path": "rect/agua_riles_alcantarillado.json",
+      "name": "agua_riles_alcantarillado.json",
+      "ext": ".json",
+      "language": "JSON",
+      "size": 1345578,
+      "text": true,
+      "important": false
+    },
+    {
+      "path": "rect/rp_generacion.json",
+      "name": "rp_generacion.json",
+      "ext": ".json",
+      "language": "JSON",
+      "size": 9611988,
+      "text": true,
+      "important": false
+    },
+    {
+      "path": "rect/agua_lodos_pta.json",
+      "name": "agua_lodos_pta.json",
+      "ext": ".json",
+      "language": "JSON",
+      "size": 227749,
+      "text": true,
+      "important": false
+    },
+    {
+      "path": "rect/puntual_aire.json",
+      "name": "puntual_aire.json",
+      "ext": ".json",
+      "language": "JSON",
+      "size": 11844423,
+      "text": true,
+      "important": false
+    },
+    {
+      "path": "rect/agua_emisiones.json",
+      "name": "agua_emisiones.json",
+      "ext": ".json",
+      "language": "JSON",
+      "size": 694211,
+      "text": true,
+      "important": false
+    },
+    {
+      "path": "rect/rnp_destinatarios.json",
+      "name": "rnp_destinatarios.json",
+      "ext": ".json",
+      "language": "JSON",
+      "size": 504321,
+      "text": true,
+      "important": false
+    },
+    {
+      "path": "rect/Nueva carpeta/agua_lodos_pta.shp",
+      "name": "agua_lodos_pta.shp",
+      "ext": ".shp",
+      "language": "Other",
+      "size": 7408,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "rect/Nueva carpeta/agua_riles_alcantarillado.shx",
+      "name": "agua_riles_alcantarillado.shx",
+      "ext": ".shx",
+      "language": "Other",
+      "size": 12220,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "rect/Nueva carpeta/agua_riles_alcantarillado.prj",
+      "name": "agua_riles_alcantarillado.prj",
+      "ext": ".prj",
+      "language": "Other",
+      "size": 132,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "rect/Nueva carpeta/agua_lodos_pta.prj",
+      "name": "agua_lodos_pta.prj",
+      "ext": ".prj",
+      "language": "Other",
+      "size": 132,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "rect/Nueva carpeta/agua_emisiones.shx",
+      "name": "agua_emisiones.shx",
+      "ext": ".shx",
+      "language": "Other",
+      "size": 6652,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "rect/Nueva carpeta/agua_riles_alcantarillado.shp",
+      "name": "agua_riles_alcantarillado.shp",
+      "ext": ".shp",
+      "language": "Other",
+      "size": 42520,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "rect/Nueva carpeta/puntual_aire.dbf",
+      "name": "puntual_aire.dbf",
+      "ext": ".dbf",
+      "language": "Other",
+      "size": 9620130,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "rect/Nueva carpeta/puntual_aire.shp",
+      "name": "puntual_aire.shp",
+      "ext": ".shp",
+      "language": "Other",
+      "size": 374180,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "rect/Nueva carpeta/agua_emisiones.dbf",
+      "name": "agua_emisiones.dbf",
+      "ext": ".dbf",
+      "language": "Other",
+      "size": 539013,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "rect/Nueva carpeta/rp_generacion.dbf",
+      "name": "rp_generacion.dbf",
+      "ext": ".dbf",
+      "language": "Other",
+      "size": 8220806,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "rect/Nueva carpeta/rp_destinatario.dbf",
+      "name": "rp_destinatario.dbf",
+      "ext": ".dbf",
+      "language": "Other",
+      "size": 96994,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "rect/Nueva carpeta/rnp_generacion_industrial.shp",
+      "name": "rnp_generacion_industrial.shp",
+      "ext": ".shp",
+      "language": "Other",
+      "size": 260668,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "rect/Nueva carpeta/rp_destinatario.prj",
+      "name": "rp_destinatario.prj",
+      "ext": ".prj",
+      "language": "Other",
+      "size": 132,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "rect/Nueva carpeta/agua_lodos_pta.dbf",
+      "name": "agua_lodos_pta.dbf",
+      "ext": ".dbf",
+      "language": "Other",
+      "size": 155703,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "rect/Nueva carpeta/agua_emisiones.shp",
+      "name": "agua_emisiones.shp",
+      "ext": ".shp",
+      "language": "Other",
+      "size": 23032,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "rect/Nueva carpeta/puntual_aire.shx",
+      "name": "puntual_aire.shx",
+      "ext": ".shx",
+      "language": "Other",
+      "size": 106980,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "rect/Nueva carpeta/rnp_destinatarios.shp",
+      "name": "rnp_destinatarios.shp",
+      "ext": ".shp",
+      "language": "Other",
+      "size": 16564,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "rect/Nueva carpeta/rp_destinatario.shx",
+      "name": "rp_destinatario.shx",
+      "ext": ".shx",
+      "language": "Other",
+      "size": 1316,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "rect/Nueva carpeta/agua_riles_alcantarillado.dbf",
+      "name": "agua_riles_alcantarillado.dbf",
+      "ext": ".dbf",
+      "language": "Other",
+      "size": 1061430,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "rect/Nueva carpeta/rnp_generacion_industrial.dbf",
+      "name": "rnp_generacion_industrial.dbf",
+      "ext": ".dbf",
+      "language": "Other",
+      "size": 6682638,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "rect/Nueva carpeta/rnp_destinatarios.shx",
+      "name": "rnp_destinatarios.shx",
+      "ext": ".shx",
+      "language": "Other",
+      "size": 4804,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "rect/Nueva carpeta/rnp_destinatarios.dbf",
+      "name": "rnp_destinatarios.dbf",
+      "ext": ".dbf",
+      "language": "Other",
+      "size": 420174,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "rect/Nueva carpeta/rp_generacion.shx",
+      "name": "rp_generacion.shx",
+      "ext": ".shx",
+      "language": "Other",
+      "size": 88724,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "rect/Nueva carpeta/rnp_generacion_industrial.shx",
+      "name": "rnp_generacion_industrial.shx",
+      "ext": ".shx",
+      "language": "Other",
+      "size": 74548,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "rect/Nueva carpeta/rnp_destinatarios.prj",
+      "name": "rnp_destinatarios.prj",
+      "ext": ".prj",
+      "language": "Other",
+      "size": 132,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "rect/Nueva carpeta/rp_generacion.shp",
+      "name": "rp_generacion.shp",
+      "ext": ".shp",
+      "language": "Other",
+      "size": 310284,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "rect/Nueva carpeta/rp_destinatario.shp",
+      "name": "rp_destinatario.shp",
+      "ext": ".shp",
+      "language": "Other",
+      "size": 4356,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "rect/Nueva carpeta/agua_lodos_pta.shx",
+      "name": "agua_lodos_pta.shx",
+      "ext": ".shx",
+      "language": "Other",
+      "size": 2188,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "educacion/Instituciones_EdSuperior_2020.json",
+      "name": "Instituciones_EdSuperior_2020.json",
+      "ext": ".json",
+      "language": "JSON",
+      "size": 637128,
+      "text": true,
+      "important": false
+    },
+    {
+      "path": "educacion/Establecimientos_Educacionales_2021.zip",
+      "name": "Establecimientos_Educacionales_2021.zip",
+      "ext": ".zip",
+      "language": "Other",
+      "size": 1396095,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "educacion/Instituciones_EdSuperior_2020.zip",
+      "name": "Instituciones_EdSuperior_2020.zip",
+      "ext": ".zip",
+      "language": "Other",
+      "size": 70384,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "educacion/Establecimientos_EdParvularia2021.json",
+      "name": "Establecimientos_EdParvularia2021.json",
+      "ext": ".json",
+      "language": "JSON",
+      "size": 8408182,
+      "text": true,
+      "important": false
+    },
+    {
+      "path": "educacion/Establecimientos_EdParvularia2021.zip",
+      "name": "Establecimientos_EdParvularia2021.zip",
+      "ext": ".zip",
+      "language": "Other",
+      "size": 1347073,
+      "text": false,
+      "important": false
+    },
+    {
+      "path": "educacion/Establecimientos_Educacionales_2021.json",
+      "name": "Establecimientos_Educacionales_2021.json",
+      "ext": ".json",
+      "language": "JSON",
+      "size": 7936719,
+      "text": true,
+      "important": false
+    },
+    {
+      "path": ".github/workflows/readme.yml",
+      "name": "readme.yml",
+      "ext": ".yml",
+      "language": "YAML",
+      "size": 223,
+      "text": true,
+      "important": false
+    }
+  ],
+  "structure": {
+    ".gitattributes": 1,
+    "rect": 36,
+    "educacion": 6,
+    ".github": 1
+  },
+  "important_files": [
+    ".github/workflows/readme.yml",
+    "rect/Nueva carpeta/agua_emisiones.dbf",
+    "rect/Nueva carpeta/agua_lodos_pta.dbf",
+    "rect/Nueva carpeta/agua_riles_alcantarillado.dbf",
+    "rect/Nueva carpeta/puntual_aire.dbf",
+    "rect/Nueva carpeta/rnp_destinatarios.dbf",
+    "rect/Nueva carpeta/rnp_generacion_industrial.dbf",
+    "rect/Nueva carpeta/rp_destinatario.dbf",
+    "rect/Nueva carpeta/rp_generacion.dbf"
+  ],
+  "technologies": {
+    "Express": {
+      "confidence": "low",
+      "evidence": [
+        {
+          "file": "rect/agua_riles_alcantarillado.json",
+          "line": 1,
+          "weight": 1,
+          "pattern": "\\bexpress\\b"
+        }
+      ]
+    }
+  },
+  "dependencies": {
+    "npm": [],
+    "python": []
+  },
+  "environment_variables": [],
+  "api": [],
+  "database_tables": [],
+  "capability_signals": {
+    "Mapas / cartografía": {
+      "confidence": "low",
+      "signals": [
+        {
+          "keyword": "mapa",
+          "file": "rect/agua_lodos_pta.json",
+          "line": 1
+        }
+      ]
+    },
+    "Exportación": {
+      "confidence": "low",
+      "signals": [
+        {
+          "keyword": "export",
+          "file": "rect/rp_destinatario.json",
+          "line": 1
+        }
+      ]
+    }
+  },
+  "analysis": {},
+  "existing_readme": {
+    "exists": false,
+    "summary": []
+  }
+}
